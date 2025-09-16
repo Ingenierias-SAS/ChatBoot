@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChatBot Interactivo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <button class="chat-toggle" id="chatToggle">
+    <img src="img/mensaje negro.png" alt="Abrir chat">
+  </button>
+
+  <div class="chat-container" id="chatContainer">
+    <div class="chat-header">
+        ChatBot Interactivo
+      <span class="chat-close" id="chatClose">&times;</span>
+    </div>
+
+    <div class="chat-tabs">
+      <div class="chat-tab active" onclick="switchTab(event, 'asesoria')">Asesoría</div>
+      <div class="chat-tab" onclick="switchTab(event, 'captacion')">Captación</div>
+      <div class="chat-tab" onclick="switchTab(event, 'tareas')">Tareas</div>
+      <div class="chat-tab" onclick="switchTab(event, 'servicios')">Servicios</div>
+      <div class="chat-tab" onclick="switchTab(event, 'predictivo')">Predictivo</div>
+    </div>
+
+    <div class="chat-messages" id="chatMessages">
+      <div class="message bot">¡Hola! Selecciona una opción arriba para comenzar 🚀</div>
+    </div>
+
+    <div class="chat-input">
+      <input type="text" id="userInput" placeholder="Escribe tu mensaje...">
+      <button onclick="sendMessage()">Enviar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
